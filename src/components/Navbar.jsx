@@ -53,25 +53,17 @@ export default function Navbar({ onOpenContact }) {
         <div className="flex items-center justify-between">
           {/* Brand Logo */}
           <a href="#hero" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-500 to-purple-600 p-[2px] shadow-lg shadow-blue-500/20 group-hover:shadow-blue-500/40 transition-all duration-300">
-              <div className="w-full h-full bg-[#0b0f19] rounded-[10px] flex items-center justify-center">
-                <Sparkles className="w-5 h-5 text-blue-400 group-hover:rotate-12 transition-transform duration-300" />
-              </div>
+            <div className="bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl border border-white/20 shadow-lg shadow-blue-500/10 group-hover:shadow-blue-500/25 group-hover:scale-105 transition-all duration-300 flex items-center">
+              <img 
+                src="/logo.png" 
+                alt="Tcongs Infotech Official Logo" 
+                className="h-8 sm:h-9 object-contain"
+              />
             </div>
-            <div className="flex flex-col">
-              <div className="flex items-center gap-1.5">
-                <span className="text-xl font-extrabold tracking-tight text-white font-sans">
-                  TCONGS
-                </span>
-                <span className="text-xl font-extrabold text-blue-500">
-                  INFOTECH
-                </span>
-              </div>
-              <span className="text-[10px] text-gray-400 font-medium tracking-wider uppercase flex items-center gap-1">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                Global Tech Agency
-              </span>
-            </div>
+            <span className="text-[10px] text-gray-400 font-medium tracking-wider uppercase hidden xl:flex items-center gap-1.5">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              Global Tech Agency
+            </span>
           </a>
 
           {/* Desktop Navigation Links */}

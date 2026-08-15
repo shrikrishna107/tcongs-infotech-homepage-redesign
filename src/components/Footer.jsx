@@ -12,14 +12,12 @@ export default function Footer({ onOpenContact }) {
           {/* Column 1: Company Profile (4 cols) */}
           <div className="lg:col-span-4 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-600 to-purple-600 p-[2px]">
-                <div className="w-full h-full bg-[#070a12] rounded-[10px] flex items-center justify-center">
-                  <Sparkles className="w-4 h-4 text-blue-400" />
-                </div>
-              </div>
-              <div className="flex items-center gap-1">
-                <span className="text-xl font-extrabold text-white">TCONGS</span>
-                <span className="text-xl font-extrabold text-blue-500">INFOTECH</span>
+              <div className="bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl border border-white/20 shadow-md inline-flex items-center">
+                <img 
+                  src="/logo.png" 
+                  alt="Tcongs Infotech Official Logo" 
+                  className="h-7 w-auto object-contain"
+                />
               </div>
             </div>
 
