@@ -74,7 +74,7 @@ export default function TrustBar() {
                 key={region}
                 className="px-3 py-1 text-xs font-semibold rounded-full bg-slate-800 text-gray-300 border border-white/10"
               >
-                🇮🇳 {region === "India" ? "India" : region === "USA" ? "🇺🇸 USA" : region === "Canada" ? "🇨🇦 Canada" : "🇦🇪 UAE"}
+                {region === "India" ? "🇮🇳 India" : region === "USA" ? "🇺🇸 USA" : region === "Canada" ? "🇨🇦 Canada" : region === "UK" ? "🇬🇧 UK" : "🇦🇪 UAE"}
               </span>
             ))}
           </div>

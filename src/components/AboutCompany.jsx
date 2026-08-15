@@ -88,7 +88,7 @@ export default function AboutCompany() {
                     <span>HQ: Mumbai, India</span>
                   </div>
                   <span className="px-2 py-0.5 text-[10px] font-bold bg-blue-500/10 text-blue-400 rounded-full border border-blue-500/20">
-                    EST. 2018+
+                    8+ YEARS EXPERTISE
                   </span>
                 </div>
 
@@ -96,7 +96,7 @@ export default function AboutCompany() {
                 <div className="space-y-4">
                   <h4 className="text-sm font-bold text-white flex items-center justify-between">
                     <span>Global Footprint</span>
-                    <span className="text-xs text-gray-400 font-normal">India • USA • Canada • UAE</span>
+                    <span className="text-xs text-gray-400 font-normal">India • USA • UK • Canada • UAE</span>
                   </h4>
 
                   <div className="space-y-3">

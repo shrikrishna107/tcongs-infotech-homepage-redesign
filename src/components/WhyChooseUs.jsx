@@ -40,7 +40,7 @@ export default function WhyChooseUs({ onOpenContact }) {
     },
     {
       icon: Sparkles,
-      title: "2026 Ready Technology Stack",
+      title: "Modern Technology Ecosystem",
       desc: "Building with modern frameworks (React, Node, Flutter, Shopify, AWS) and Generative Engine Optimization (GEO) strategies."
     }
   ];

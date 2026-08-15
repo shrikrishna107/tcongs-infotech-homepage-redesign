@@ -74,7 +74,7 @@ export default function Footer({ onOpenContact }) {
               <li>• Build High-Converting Stores</li>
               <li>• Optimize Listings for Sales</li>
               <li>• Run Profitable Ad Campaigns</li>
-              <li>• Grow Globally across USA & UAE</li>
+              <li>• Grow Globally across India, USA, UK, Canada & UAE</li>
             </ul>
 
             <div className="pt-3">

@@ -68,7 +68,7 @@ export default function Technologies() {
 
                 <div className="mt-6 pt-4 border-t border-white/5 text-[11px] font-medium text-gray-400 flex items-center justify-between">
                   <span>Optimized Performance</span>
-                  <span className="text-blue-400 font-semibold">2026 Ready</span>
+                  <span className="text-blue-400 font-semibold">Scalable Architecture</span>
                 </div>
               </div>
             );

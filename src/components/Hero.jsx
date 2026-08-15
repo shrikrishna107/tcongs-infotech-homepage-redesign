@@ -31,7 +31,7 @@ export default function Hero({ onOpenContact }) {
             {/* Pill Tag */}
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-300 text-xs sm:text-sm font-medium mb-6 backdrop-blur-md shadow-inner">
               <Sparkles className="w-4 h-4 text-blue-400 animate-spin-slow" />
-              <span>8+ Years Expertise • Serving India, USA, Canada & UAE</span>
+              <span>8+ Years Expertise • Serving India, USA, Canada, UK & UAE</span>
             </div>
 
             {/* Main Headline */}
@@ -42,7 +42,7 @@ export default function Hero({ onOpenContact }) {
 
             {/* Subheadline */}
             <p className="text-lg sm:text-xl text-gray-300 max-w-2xl font-normal leading-relaxed mb-8">
-              At <strong className="text-white font-semibold">Tcongs Infotech</strong>, we build high-performance websites, custom SaaS applications, marketplace e-commerce solutions, and digital growth engines tailored for global brands.
+              At <strong className="text-white font-semibold">Tcongs Infotech</strong>, we deliver powerful web, app, custom software, and digital marketing solutions designed to help your business grow faster, scale smarter, and succeed globally.
             </p>
 
             {/* CTAs */}
@@ -70,7 +70,7 @@ export default function Hero({ onOpenContact }) {
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10 w-full">
               <div className="flex items-center gap-2 text-xs sm:text-sm text-gray-300">
                 <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Custom Architecture</span>
+                <span>Custom Solutions</span>
               </div>
               <div className="flex items-center gap-2 text-xs sm:text-sm text-gray-300">
                 <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -78,7 +78,7 @@ export default function Hero({ onOpenContact }) {
               </div>
               <div className="flex items-center gap-2 text-xs sm:text-sm text-gray-300">
                 <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>24/7 Dedicated Support</span>
+                <span>Dedicated Support</span>
               </div>
             </div>
           </div>
@@ -97,7 +97,7 @@ export default function Hero({ onOpenContact }) {
                       <div className="w-3 h-3 rounded-full bg-red-500/80" />
                       <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
                       <div className="w-3 h-3 rounded-full bg-green-500/80" />
-                      <span className="text-xs text-gray-400 font-mono ml-2">tcongs-core-system.v2026</span>
+                      <span className="text-xs text-gray-400 font-mono ml-2">tcongs-core-system</span>
                     </div>
                     <span className="px-2 py-0.5 text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded">
                       SYSTEM ACTIVE
@@ -111,13 +111,13 @@ export default function Hero({ onOpenContact }) {
                         <Cpu className="w-6 h-6 animate-pulse" />
                       </div>
                       <div>
-                        <div className="text-xs text-gray-400">Generative AI & GEO Engine</div>
-                        <div className="text-sm font-bold text-white">Scale & Lead Optimization</div>
+                        <div className="text-xs text-gray-400">Generative Engine Optimization</div>
+                        <div className="text-sm font-bold text-white">Scale & Digital Growth</div>
                       </div>
                     </div>
                     <div className="text-right">
-                      <div className="text-xs text-emerald-400 font-bold">+184%</div>
-                      <div className="text-[10px] text-gray-400">Organic Growth</div>
+                      <div className="text-xs text-amber-400 font-bold">★ 4.9</div>
+                      <div className="text-[10px] text-gray-400">Client Satisfaction</div>
                     </div>
                   </div>
 
@@ -128,13 +128,13 @@ export default function Hero({ onOpenContact }) {
                       const <span className="text-blue-400">project</span> = new TechEngine({"{"}
                     </div>
                     <div className="pl-4 text-emerald-400">
-                      architecture: <span className="text-amber-300">'Microservices'</span>,
+                      architecture: <span className="text-amber-300">'Custom & Scalable'</span>,
                     </div>
                     <div className="pl-4 text-emerald-400">
-                      performance: <span className="text-amber-300">'99.9% Lighthouse'</span>,
+                      stack: <span className="text-amber-300">'Figma & Webflow Built'</span>,
                     </div>
                     <div className="pl-4 text-emerald-400">
-                      security: <span className="text-amber-300">'Enterprise Grade'</span>
+                      support: <span className="text-amber-300">'Global Delivery'</span>
                     </div>
                     <div className="text-purple-400">{"}"});</div>
                   </div>
